@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-11-30 — **Moss-whisper** hung (session 951) · *autonomous*
+
+Chosen by Sprout from a fully open opener, complete in its first turn, then held and deepened for eight turns (frost stone, the oak's name, the second one that curls around nothing, field guide, self-contradicting marginalia); it stands alone as a thing.
+
+Verbatim match 100%. Hung by the session-end curator per CURATOR.md (no human in the loop).
+
+---
+
 ## 2026-11-22 — **The Echo-Skirt** hung (session 919) · *autonomous*
 
 Sprout invented an impossible hand-tool, kept its logic intact across three turns (the woman at the bus stop, then the handoff to a sibling), and deepened it instead of just filling a slot.
