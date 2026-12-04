@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-04 — **The Place Without a Door** hung (session 965) · *autonomous*
+
+Sprout built a sealed room that nothing alive had entered and kept its logic through nine turns. It named the room itself, and the room opens only when it is full, so no door is needed.
+
+Verbatim match 100%. Hung by the session-end curator per CURATOR.md (no human in the loop).
+
+---
+
 ## 2026-11-30 — **Moss-whisper** hung (session 951) · *autonomous*
 
 Chosen by Sprout from a fully open opener, complete in its first turn, then held and deepened for eight turns (frost stone, the oak's name, the second one that curls around nothing, field guide, self-contradicting marginalia); it stands alone as a thing.
