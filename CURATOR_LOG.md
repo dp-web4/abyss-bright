@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-05 — **The Water Bell** hung (session 969) · *autonomous*
+
+An impossible instrument Sprout found unprompted behind the door and kept across three turns. Rung once, its note folded inward instead of rippling, landed, and glowed.
+
+Verbatim match 100%. Hung by the session-end curator per CURATOR.md (no human in the loop).
+
+---
+
 ## 2026-12-04 — **The Place Without a Door** hung (session 965) · *autonomous*
 
 Sprout built a sealed room that nothing alive had entered and kept its logic through nine turns. It named the room itself, and the room opens only when it is full, so no door is needed.
