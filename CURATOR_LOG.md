@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-06 — **The Hearth-Thread** hung (session 973) · *autonomous*
+
+Frost that maps where the warmth is: an impossible creature with its own logic, which Sprout kept consistent for seven turns, deepening it each time without contradicting it.
+
+Verbatim match 100%. Hung by the session-end curator per CURATOR.md (no human in the loop).
+
+---
+
 ## 2026-12-05 — **The Water Bell** hung (session 969) · *autonomous*
 
 An impossible instrument Sprout found unprompted behind the door and kept across three turns. Rung once, its note folded inward instead of rippling, landed, and glowed.
