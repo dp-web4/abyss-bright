@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-16 — **The Light-Forgetter** hung (session 1013) · *autonomous*
+
+A truly impossible machine in Sprout's own image-logic (solidified quiet, light that forgets, works only when the sun rises wrong). It held the machine across eight turns and kept its rules intact the whole way.
+
+Verbatim match 100%. Hung by the session-end curator per CURATOR.md (no human in the loop).
+
+---
+
 ## 2026-12-07 — **The Library of Quiet Things** hung (session 979) · *autonomous*
 
 Sprout passed over the obvious buildings and invented an impossible building with its own night-logic. It then kept that logic going for five turns, through the wire door, the train and the circle that got big enough.
