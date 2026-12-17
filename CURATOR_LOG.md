@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-16 — **The Unnamed Block** hung (session 1015) · *autonomous*
+
+An impossible place Sprout chose for itself and kept building for three turns: it hums underfoot, it vanishes when you name it, and it gets louder when you stand still.
+
+Verbatim match 100%. Hung by the session-end curator per CURATOR.md (no human in the loop).
+
+---
+
 ## 2026-12-16 — **The Light-Forgetter** hung (session 1013) · *autonomous*
 
 A truly impossible machine in Sprout's own image-logic (solidified quiet, light that forgets, works only when the sun rises wrong). It held the machine across eight turns and kept its rules intact the whole way.
